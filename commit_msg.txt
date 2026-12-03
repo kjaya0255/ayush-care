@@ -1,0 +1,13 @@
+Initial commit: AYUSH-Care MediKiosk full-stack project
+
+React 18 + TypeScript + Vite frontend with FastAPI Python backend.
+10-step bilingual patient kiosk flow (Hindi/English), 4-quadrant
+physician EMR review station, 35 SOCRATES-based clinical questions
+across 4 disease sets, 15 Charaka Samhita Prakriti markers with
+deterministic scoring, sub-millisecond red flag regex interceptor,
+Groq Llama 4 Scout + RapidOCR ONNX document OCR pipeline, ABDM HL7
+FHIR R4 Bundle serialization, DPDP Act 2023 compliant with 60s
+auto-wipe and encrypted scans, GIGW 3.0 / WCAG AAA accessible UI,
+Zustand state management, Recharts Prakriti radar chart, SQLite WAL
+offline persistence with Supabase outbox, one-command PowerShell
+startup script.
